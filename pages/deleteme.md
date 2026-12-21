@@ -35,6 +35,8 @@ shows the complexity of removal. The creators also have related sites [JustGetMy
 
 - [AccountKiller](https://www.accountkiller.com/en/all-sites) - removal instructions for a large number of sites, mainly Western.
 
+- [f*ck data brokers](https://databrokers.dev/) - a free, open-source local tool for generating and tracking deletion and opt-out requests to registered data brokers in its supported jurisdictions.
+
 Even if you couldn't find the removal instructions for the site you need, don't despair. There is always the option to write
 to support and request the deletion of your account under GDPR.
 
