@@ -121,7 +121,42 @@ real life, original and not very good ways are invented, examples can be read fr
 
 ## Photo metadata
 
-*The section will be updated*
+A photo carries more than pixels. Cameras and phones write EXIF data into the file: the device make and model, the lens,
+the date and time it was taken (often with the time zone), the software that last saved it and, if location access was on,
+GPS coordinates and altitude. A few photos taken at home are enough to pin down the address, and their dates show when you are usually there.
+
+### Where metadata survives
+
+Most large social networks remove EXIF when you upload a photo, but many other channels pass the original file through untouched:
+
+- messengers, when you send a picture as a file or document rather than as a photo (Telegram "Send as file", WhatsApp "Document");
+- email attachments and links to cloud storage;
+- forums, classified ads and personal websites that do not process uploads.
+
+Do not rely on the platform: what it strips today it may keep tomorrow, and the original stays on your phone and in your backups.
+
+### How to check a photo
+
+- iPhone: open the photo in Photos and swipe up or tap ⓘ. Android (Google Photos): open the photo and swipe up.
+- Windows: right-click the file → Properties → Details. macOS: open it in Preview → Tools → Show Inspector.
+- [ExifTool](https://exiftool.org/) shows every tag: `exiftool -a -G1 photo.jpg`.
+- [Fileverity photo metadata viewer](https://fileverity.com/en/photo-metadata-viewer) shows the camera, dates, software and GPS location
+right in the browser; the file is not uploaded.
+
+If the photo itself is private, avoid online viewers that upload the file to a server.
+
+### How to remove it
+
+- Turn off location tagging in the camera. iPhone: Settings → Privacy & Security → Location Services → Camera → Never;
+on Android the switch is usually in the camera app settings.
+- On iPhone, tap Options at the top of the share sheet and switch off Location before sending a photo.
+- Windows: Properties → Details → Remove Properties and Personal Information.
+- ExifTool: `exiftool -all= photo.jpg` removes all metadata (it keeps a backup copy as photo.jpg_original).
+- On Android, [Scrambled Exif](https://gitlab.com/juanitobananas/scrambled-exif) removes EXIF when you share a picture;
+on Linux, [MAT2](https://github.com/jvoisin/mat2) cleans images and documents.
+
+Removing metadata does not remove what is in the frame: the view from a window, a street sign, a reflection in glasses
+or a uniform can still give away the place.
 
 ## Materials used and useful links
 
