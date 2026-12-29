@@ -121,7 +121,17 @@ real life, original and not very good ways are invented, examples can be read fr
 
 ## Photo metadata
 
-*The section will be updated*
+Besides the picture itself, a photo file carries a block of metadata (EXIF). Depending on the device and settings it can hold the date and time, the camera or phone model, and the GPS coordinates of the place where the shot was taken. For a photo taken at home, those coordinates point at your front door, which is exactly the kind of detail an investigator uses to turn a photo into a physical address.
+
+**Check what a file contains.** On Windows, right click the file, Properties, Details tab: a GPS section means the location is inside the file. On macOS, Preview, Tools, Show Inspector, GPS tab. On any platform, `exiftool photo.jpg` prints every tag.
+
+**Stop it at the source.** Turn off location access for the camera app (on iPhone: Settings, Privacy and Security, Location Services, Camera, Never). New photos then carry no GPS block. It does not change photos you already took.
+
+**Strip it before sending.** `exiftool -all= photo.jpg` removes the whole metadata block (it keeps a backup of the original next to the file). The iPhone share sheet also has an option to leave the location out, and Windows has "Remove Properties and Personal Information" in the Details tab.
+
+**Know which channels keep the original.** Large social networks generally re-encode uploaded images, so the original block is not passed along, but verify it by downloading one of your own posts and inspecting it. The leaks come from channels that deliver the file untouched: email attachments, messengers when you send an image "as a file" or "as a document", cloud folder links, marketplace ads and forums, and photos sent directly to a buyer of something you sell.
+
+Stripping metadata does nothing against what is visible in the picture itself (a street sign, a view from a window), so check the frame as well. A longer walkthrough per platform: [How to remove EXIF data from photos](https://secure-os.org/articles/how-to-remove-exif-data-from-photos/).
 
 ## Materials used and useful links
 
